@@ -43,6 +43,7 @@ sources := \
 LOCAL_SRC_FILES := $(filter-out $(sources), $(LOCAL_SRC_FILES))
 
 LOCAL_C_INCLUDES += $(intermediates)/main
+LOCAL_C_INCLUDES += external/libcxx/include
 
 ifeq ($(strip $(MESA_ENABLE_ASM)),true)
 LOCAL_GENERATED_SOURCES_x86 += $(addprefix $(intermediates)/, x86/matypes.h)
